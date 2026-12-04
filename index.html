@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#12372d">
+  <meta name="description" content="Rijāl-e-Fajr community — build discipline, strengthen Imaan.">
+  <title>Rijāl-e-Fajr | 40-Day Challenge</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">☾</span><span>RIJĀL-E-FAJR<small>40-DAY CHALLENGE</small></span></a>
+    <div class="top-actions">
+      <button id="langBtn" class="ghost" type="button">اردو</button>
+      <button id="logoutBtn" class="ghost hidden" type="button">Log out</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="welcome" class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow" data-en="A COMMUNITY OF CONSISTENCY" data-ur="استقامت اختیار کرنے والی جماعت">A COMMUNITY OF CONSISTENCY</p>
+        <h1 data-en="Build discipline.<br>Strengthen Imaan." data-ur="نظم و ضبط اپنائیں۔<br>ایمان مضبوط بنائیں۔">Build discipline.<br>Strengthen Imaan.</h1>
+        <p class="intro" data-en="A shared journey of prayer, Qur’an, accountability and self-improvement." data-ur="نماز، قرآن، جواب دہی اور اپنی اصلاح کا اجتماعی سفر۔">A shared journey of prayer, Qur’an, accountability and self-improvement.</p>
+        <div class="hero-buttons">
+          <button class="primary" id="showRegister" data-en="Create account" data-ur="اکاؤنٹ بنائیں">Create account</button>
+          <button class="secondary" id="showLogin" data-en="Log in" data-ur="لاگ اِن">Log in</button>
+        </div>
+        <p class="small-note" data-en="Open to everyone. Start with sincerity and consistency." data-ur="ہر ایک کے لیے کھلا ہے۔ اخلاص اور استقامت کے ساتھ آغاز کریں۔">Open to everyone. Start with sincerity and consistency.</p>
+      </div>
+      <div class="hero-card">
+        <div class="crescent">☾</div>
+        <p class="gold-label" data-en="THE DAILY COMMITMENT" data-ur="روزانہ کا عزم">THE DAILY COMMITMENT</p>
+        <div class="commitment"><strong>5</strong><span data-en="Daily prayers" data-ur="روزانہ نمازیں">Daily prayers</span></div>
+        <div class="commitment"><strong>1</strong><span data-en="Ruku of Qur’an with meaning" data-ur="ترجمے کے ساتھ قرآن کا ایک رکوع">Ruku of Qur’an with meaning</span></div>
+        <div class="commitment"><strong>40</strong><span data-en="Days of steady effort" data-ur="مسلسل کوشش کے دن">Days of steady effort</span></div>
+        <div class="hero-rule"></div>
+        <p class="quote" data-en="“The most beloved deeds to Allah are those done regularly, even if they are few.”" data-ur="“اللہ کے نزدیک محبوب ترین اعمال وہ ہیں جو پابندی سے کیے جائیں، اگرچہ تھوڑے ہوں۔”">“The most beloved deeds to Allah are those done regularly, even if they are few.”</p>
+        <small>— Sahih al-Bukhari &amp; Sahih Muslim</small>
+      </div>
+    </section>
+
+    <section id="authPanel" class="auth-panel hidden">
+      <div class="panel-heading"><div><p class="eyebrow">RIJĀL-E-FAJR</p><h2 id="authTitle">Create your account</h2></div><button id="closeAuth" class="icon-btn" aria-label="Close">×</button></div>
+      <form id="authForm">
+        <label><span data-en="Full name" data-ur="پورا نام">Full name</span><input id="fullName" autocomplete="name" required maxlength="60" placeholder="Your name"></label>
+        <label><span data-en="Email address" data-ur="ای میل">Email address</span><input id="email" type="email" autocomplete="email" required placeholder="you@example.com"></label>
+        <label><span data-en="Password (at least 8 characters)" data-ur="پاس ورڈ (کم از کم 8 حروف)">Password (at least 8 characters)</span><input id="password" type="password" minlength="8" required autocomplete="new-password"></label>
+        <p id="authError" class="error" role="alert"></p>
+        <button class="primary full" id="authSubmit" type="submit">Create account</button>
+      </form>
+      <p class="fine-print">Prototype only: accounts are stored in this browser. Do not use a real or reused password. Online multi-user accounts will be added with a secure backend.</p>
+    </section>
+
+    <section id="dashboard" class="dashboard hidden">
+      <div class="dash-head">
+        <div><p class="eyebrow" data-en="YOUR JOURNEY STARTS HERE" data-ur="آپ کا سفر یہاں سے شروع ہوتا ہے">YOUR JOURNEY STARTS HERE</p><h2><span data-en="Assalamu alaikum," data-ur="السلام علیکم،">Assalamu alaikum,</span> <span id="memberName">Member</span></h2><p class="muted" data-en="Record your day honestly. Small consistent steps matter." data-ur="اپنے دن کا سچا ریکارڈ درج کریں۔ چھوٹے مگر مستقل قدم اہم ہیں۔">Record your day honestly. Small consistent steps matter.</p></div>
+        <div class="day-pill"><strong id="dayNumber">1</strong><span data-en="CHALLENGE DAY" data-ur="چیلنج کا دن">CHALLENGE DAY</span></div>
+      </div>
+      <div class="stats">
+        <article class="stat"><span data-en="Prayer check-ins" data-ur="نماز کی حاضری">Prayer check-ins</span><strong id="prayerCount">0/5</strong></article>
+        <article class="stat"><span data-en="Qur’an completed" data-ur="قرآن مکمل">Qur’an completed</span><strong id="quranStat">No</strong></article>
+        <article class="stat"><span data-en="Days recorded" data-ur="درج کیے گئے دن">Days recorded</span><strong id="daysRecorded">0</strong></article>
+      </div>
+      <form id="dailyForm" class="tracker">
+        <div class="section-title"><div><p class="eyebrow">01 / SALAH</p><h3 data-en="Daily prayers" data-ur="روزانہ نمازیں">Daily prayers</h3></div><span class="tag" data-en="5 prayers" data-ur="پانچ نمازیں">5 prayers</span></div>
+        <div class="prayer-grid" id="prayerGrid"></div>
+        <div class="section-title second"><div><p class="eyebrow">02 / QUR’AN</p><h3 data-en="Qur’an & reflection" data-ur="قرآن اور غور و فکر">Qur’an &amp; reflection</h3></div></div>
+        <label class="check-row"><input id="quranDone" type="checkbox"><span data-en="I recited at least one Ruku with translation" data-ur="میں نے ترجمے کے ساتھ کم از کم ایک رکوع پڑھا">I recited at least one Ruku with translation</span></label>
+        <label><span data-en="One lesson / reflection from today" data-ur="آج کا ایک سبق یا غور و فکر">One lesson / reflection from today</span><textarea id="reflection" rows="3" maxlength="500" placeholder="Write a short reflection…"></textarea></label>
+        <div class="section-title second"><div><p class="eyebrow">03 / ROUTINE</p><h3 data-en="Daily discipline" data-ur="روزانہ کا نظم">Daily discipline</h3></div></div>
+        <div class="routine-grid">
+          <label class="check-row"><input id="fajrWake" type="checkbox"><span data-en="I woke up for Fajr on time" data-ur="میں فجر کے لیے وقت پر بیدار ہوا">I woke up for Fajr on time</span></label>
+          <label class="check-row"><input id="sleepTarget" type="checkbox"><span data-en="I aimed to sleep by 10 PM" data-ur="میں نے رات 10 بجے تک سونے کی کوشش کی">I aimed to sleep by 10 PM</span></label>
+          <label class="check-row"><input id="screenDiscipline" type="checkbox"><span data-en="I avoided unnecessary mobile use" data-ur="میں نے غیر ضروری موبائل استعمال سے پرہیز کیا">I avoided unnecessary mobile use</span></label>
+        </div>
+        <label><span data-en="Anything you want to note (optional)" data-ur="کوئی اضافی بات (اختیاری)">Anything you want to note (optional)</span><textarea id="dailyNote" rows="2" maxlength="300"></textarea></label>
+        <div class="form-footer"><span id="saveStatus" class="muted">Your check-in is saved on this device.</span><button class="primary" type="submit" data-en="Save today’s update" data-ur="آج کی رپورٹ محفوظ کریں">Save today’s update</button></div>
+      </form>
+      <section class="history"><div class="section-title"><div><p class="eyebrow">YOUR RECORD</p><h3 data-en="Recent check-ins" data-ur="حالیہ رپورٹس">Recent check-ins</h3></div></div><div id="historyList" class="history-list"><p class="muted">No updates yet.</p></div></section>
+    </section>
+  </main>
+  <footer><span>☾ RIJĀL-E-FAJR</span><span data-en="A journey of sincerity and consistency." data-ur="اخلاص اور استقامت کا سفر۔">A journey of sincerity and consistency.</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
