@@ -1,0 +1,10 @@
+{
+  "name": "Rijāl-e-Fajr",
+  "short_name": "Rijāl-e-Fajr",
+  "description": "A 40-day journey of prayer, Qur'an and self-discipline.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f4ed",
+  "theme_color": "#12372d",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
